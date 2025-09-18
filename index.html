@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eko Onny - Profil Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'purple-primary': '#8B5CF6',
+                        'purple-secondary': '#A78BFA',
+                        'purple-dark': '#7C3AED',
+                        'purple-light': '#C4B5FD'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-br from-purple-50 to-purple-100 min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-md shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold bg-gradient-to-r from-purple-primary to-purple-dark bg-clip-text text-transparent">Eko Onny</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-purple-primary transition-colors">Beranda</a>
+                    <a href="#about" class="text-gray-700 hover:text-purple-primary transition-colors">Tentang</a>
+                    <a href="#skills" class="text-gray-700 hover:text-purple-primary transition-colors">Keahlian</a>
+                    <a href="#portfolio" class="text-gray-700 hover:text-purple-primary transition-colors">Portfolio</a>
+                    <a href="#contact" class="text-gray-700 hover:text-purple-primary transition-colors">Kontak</a>
+                    <button onclick="showAdminLogin()" class="bg-purple-primary text-white px-4 py-2 rounded-lg hover:bg-purple-dark transition-colors">
+                        <i class="fas fa-cog mr-2"></i>Admin
+                    </button>
+                </div>
+                <div class="md:hidden">
+                    <button onclick="toggleMobileMenu()" class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#home" class="block py-2 text-gray-700 hover:text-purple-primary">Beranda</a>
+                <a href="#about" class="block py-2 text-gray-700 hover:text-purple-primary">Tentang</a>
+                <a href="#skills" class="block py-2 text-gray-700 hover:text-purple-primary">Keahlian</a>
+                <a href="#portfolio" class="block py-2 text-gray-700 hover:text-purple-primary">Portfolio</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-purple-primary">Kontak</a>
+                <button onclick="showAdminLogin()" class="w-full text-left py-2 text-purple-primary">
+                    <i class="fas fa-cog mr-2"></i>Admin
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-20 pb-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center py-20">
+                <div class="mb-8">
+                    <div class="w-32 h-32 mx-auto rounded-full overflow-hidden shadow-2xl">
+                        <img src="https://pakonny.github.io/image/foto-profile.png" alt="Eko Onny Profile" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-full bg-gradient-to-br from-purple-primary to-purple-dark flex items-center justify-center text-white text-4xl font-bold\'>EO</div>';">
+                    </div>
+                </div>
+                <h1 id="heroName" class="text-5xl md:text-6xl font-bold text-gray-800 mb-4">Eko Onny</h1>
+                <p id="heroTitle" class="text-xl md:text-2xl text-purple-primary mb-8">Web Developer & UI/UX Designer</p>
+                <p id="heroDescription" class="text-lg text-gray-600 max-w-2xl mx-auto mb-8">Passionate about creating beautiful and functional digital experiences that make a difference.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://drive.google.com/file/d/18VxUNwTrx0bfRQ_m0ph2b0YDQldNTZcs/view?usp=drive_link" target="_blank" class="inline-block bg-purple-primary text-white px-8 py-3 rounded-lg hover:bg-purple-dark transition-colors shadow-lg">
+                        <i class="fas fa-download mr-2"></i>Download CV
+                    </a>
+                    <button class="border-2 border-purple-primary text-purple-primary px-8 py-3 rounded-lg hover:bg-purple-primary hover:text-white transition-colors">
+                        <i class="fas fa-envelope mr-2"></i>Hubungi Saya
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Tentang Saya</h2>
+                <div class="w-20 h-1 bg-purple-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="w-80 h-96 mx-auto rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2hnErvM9IP9OG-y_23yFnaYfROjckwpB_2g&s" alt="Eko Onny About" class="w-full h-full object-cover object-top" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-full bg-gradient-to-br from-purple-primary to-purple-dark flex items-center justify-center text-white text-6xl\'>EO</div>';">
+                    </div>
+                </div>
+                <div>
+                    <h3 id="aboutTitle" class="text-2xl font-bold text-gray-800 mb-4">Halo, Saya Eko Onny!</h3>
+                    <p id="aboutDescription" class="text-gray-600 mb-6 leading-relaxed">
+                        Saya adalah seorang web developer dan UI/UX designer dengan pengalaman lebih dari 5 tahun dalam industri teknologi. 
+                        Saya memiliki passion yang besar dalam menciptakan solusi digital yang inovatif dan user-friendly.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Email:</h4>
+                            <p id="aboutEmail" class="text-purple-primary">eko.onny@email.com</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Telepon:</h4>
+                            <p id="aboutPhone" class="text-purple-primary">+62 812-3456-7890</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Lokasi:</h4>
+                            <p id="aboutLocation" class="text-purple-primary">Jakarta, Indonesia</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-800">Pengalaman:</h4>
+                            <p id="aboutExperience" class="text-purple-primary">5+ Tahun</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 bg-gradient-to-br from-purple-50 to-purple-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Keahlian</h2>
+                <div class="w-20 h-1 bg-purple-primary mx-auto"></div>
+            </div>
+            <div id="skillsContainer" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Skills will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Portfolio</h2>
+                <div class="w-20 h-1 bg-purple-primary mx-auto"></div>
+            </div>
+            <div id="portfolioContainer" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gradient-to-br from-purple-primary to-purple-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Hubungi Saya</h2>
+                <div class="w-20 h-1 bg-white mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Mari Berkolaborasi!</h3>
+                    <p class="mb-8 text-purple-100">Saya selalu terbuka untuk proyek baru dan kolaborasi yang menarik. Jangan ragu untuk menghubungi saya!</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-purple-light mr-4 text-xl"></i>
+                            <span id="contactEmail">eko.onny@email.com</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-purple-light mr-4 text-xl"></i>
+                            <span id="contactPhone">+62 812-3456-7890</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-purple-light mr-4 text-xl"></i>
+                            <span id="contactLocation">Jakarta, Indonesia</span>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4 mt-8">
+                        <a href="#" class="bg-white/20 p-3 rounded-full hover:bg-white/30 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="bg-white/20 p-3 rounded-full hover:bg-white/30 transition-colors">
+                            <i class="fab fa-github text-xl"></i>
+                        </a>
+                        <a href="#" class="bg-white/20 p-3 rounded-full hover:bg-white/30 transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md rounded-2xl p-8">
+                    <form onsubmit="submitContactForm(event)" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Nama</label>
+                            <input type="text" id="contactName" class="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-lg focus:outline-none focus:border-white text-white placeholder-purple-200" placeholder="Nama Anda" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Email</label>
+                            <input type="email" id="contactEmailInput" class="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-lg focus:outline-none focus:border-white text-white placeholder-purple-200" placeholder="email@example.com" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Pesan</label>
+                            <textarea rows="4" id="contactMessage" class="w-full px-4 py-3 bg-white/20 border border-white/30 rounded-lg focus:outline-none focus:border-white text-white placeholder-purple-200" placeholder="Tulis pesan Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-white text-purple-primary py-3 rounded-lg hover:bg-purple-50 transition-colors font-semibold">
+                            <i class="fas fa-paper-plane mr-2"></i>Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Eko Onny. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Admin Login Modal -->
+    <div id="adminLoginModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden z-50 flex items-center justify-center">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4">
+            <div class="text-center mb-6">
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Admin Login</h3>
+                <p class="text-gray-600">Masukkan kredensial admin untuk mengakses panel</p>
+            </div>
+            <form onsubmit="adminLogin(event)" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Username</label>
+                    <input type="text" id="adminUsername" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" placeholder="admin" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Password</label>
+                    <input type="password" id="adminPassword" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" placeholder="password" required>
+                </div>
+                <div class="flex space-x-4">
+                    <button type="submit" class="flex-1 bg-purple-primary text-white py-3 rounded-lg hover:bg-purple-dark transition-colors">
+                        <i class="fas fa-sign-in-alt mr-2"></i>Login
+                    </button>
+                    <button type="button" onclick="hideAdminLogin()" class="flex-1 bg-gray-300 text-gray-700 py-3 rounded-lg hover:bg-gray-400 transition-colors">
+                        Batal
+                    </button>
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div id="adminPanel" class="fixed inset-0 bg-white hidden z-50 overflow-y-auto">
+        <div class="min-h-screen bg-gradient-to-br from-purple-50 to-purple-100">
+            <!-- Admin Header -->
+            <div class="bg-white shadow-lg">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex justify-between items-center py-4">
+                        <h1 class="text-2xl font-bold text-purple-primary">
+                            <i class="fas fa-cog mr-2"></i>Admin Panel
+                        </h1>
+                        <div class="flex items-center space-x-4">
+                            <span class="text-gray-600">Selamat datang, Admin</span>
+                            <button onclick="adminLogout()" class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition-colors">
+                                <i class="fas fa-sign-out-alt mr-2"></i>Logout
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Admin Content -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                <!-- Admin Tabs -->
+                <div class="mb-8">
+                    <div class="border-b border-gray-200">
+                        <nav class="-mb-px flex space-x-8">
+                            <button onclick="showAdminTab('profile')" class="admin-tab-btn active py-2 px-1 border-b-2 border-purple-primary text-purple-primary font-medium">
+                                <i class="fas fa-user mr-2"></i>Profil
+                            </button>
+                            <button onclick="showAdminTab('skills')" class="admin-tab-btn py-2 px-1 border-b-2 border-transparent text-gray-500 hover:text-gray-700 font-medium">
+                                <i class="fas fa-code mr-2"></i>Keahlian
+                            </button>
+                            <button onclick="showAdminTab('portfolio')" class="admin-tab-btn py-2 px-1 border-b-2 border-transparent text-gray-500 hover:text-gray-700 font-medium">
+                                <i class="fas fa-briefcase mr-2"></i>Portfolio
+                            </button>
+                            <button onclick="showAdminTab('messages')" class="admin-tab-btn py-2 px-1 border-b-2 border-transparent text-gray-500 hover:text-gray-700 font-medium">
+                                <i class="fas fa-envelope mr-2"></i>Pesan <span id="messageCount" class="bg-red-500 text-white text-xs px-2 py-1 rounded-full ml-1">0</span>
+                            </button>
+                        </nav>
+                    </div>
+                </div>
+
+                <!-- Profile Tab -->
+                <div id="profileTab" class="admin-tab-content">
+                    <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <h3 class="text-xl font-bold text-gray-800 mb-6">Edit Profil</h3>
+                        <form onsubmit="updateProfile(event)" class="space-y-6">
+                            <!-- Profile Images Section -->
+                            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Foto Profil Hero</label>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-gray-300">
+                                            <img id="heroImagePreview" src="https://pakonny.github.io/image/foto-profile.png" alt="Hero Profile" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-full bg-gradient-to-br from-purple-primary to-purple-dark flex items-center justify-center text-white text-sm font-bold\'>EO</div>';">
+                                        </div>
+                                        <div class="flex-1">
+                                            <input type="file" id="heroImageUpload" accept="image/*" class="hidden" onchange="previewImage(this, 'heroImagePreview')">
+                                            <button type="button" onclick="document.getElementById('heroImageUpload').click()" class="bg-purple-primary text-white px-4 py-2 rounded-lg hover:bg-purple-dark transition-colors text-sm">
+                                                <i class="fas fa-upload mr-2"></i>Upload Gambar
+                                            </button>
+                                            <p class="text-xs text-gray-500 mt-1">Atau masukkan URL gambar:</p>
+                                            <input type="url" id="heroImageUrl" placeholder="https://example.com/image.jpg" class="w-full px-3 py-2 border border-gray-300 rounded text-sm mt-1" onchange="updateImageFromUrl(this.value, 'heroImagePreview')">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Foto Tentang Saya</label>
+                                    <div class="flex items-center space-x-4">
+                                        <div class="w-20 h-24 rounded-lg overflow-hidden border-2 border-gray-300">
+                                            <img id="aboutImagePreview" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2hnErvM9IP9OG-y_23yFnaYfROjckwpB_2g&s" alt="About Profile" class="w-full h-full object-cover object-top" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-full bg-gradient-to-br from-purple-primary to-purple-dark flex items-center justify-center text-white text-sm font-bold\'>EO</div>';">
+                                        </div>
+                                        <div class="flex-1">
+                                            <input type="file" id="aboutImageUpload" accept="image/*" class="hidden" onchange="previewImage(this, 'aboutImagePreview')">
+                                            <button type="button" onclick="document.getElementById('aboutImageUpload').click()" class="bg-purple-primary text-white px-4 py-2 rounded-lg hover:bg-purple-dark transition-colors text-sm">
+                                                <i class="fas fa-upload mr-2"></i>Upload Gambar
+                                            </button>
+                                            <p class="text-xs text-gray-500 mt-1">Atau masukkan URL gambar:</p>
+                                            <input type="url" id="aboutImageUrl" placeholder="https://example.com/image.jpg" class="w-full px-3 py-2 border border-gray-300 rounded text-sm mt-1" onchange="updateImageFromUrl(this.value, 'aboutImagePreview')">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Nama</label>
+                                    <input type="text" id="editName" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" value="Eko Onny">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Jabatan</label>
+                                    <input type="text" id="editTitle" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" value="Web Developer & UI/UX Designer">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                    <input type="email" id="editEmail" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" value="eko.onny@email.com">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Telepon</label>
+                                    <input type="text" id="editPhone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" value="+62 812-3456-7890">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Lokasi</label>
+                                    <input type="text" id="editLocation" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" value="Jakarta, Indonesia">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Pengalaman</label>
+                                    <input type="text" id="editExperience" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" value="5+ Tahun">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Deskripsi Hero</label>
+                                <textarea id="editHeroDescription" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary">Passionate about creating beautiful and functional digital experiences that make a difference.</textarea>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Tentang Saya</label>
+                                <textarea id="editAboutDescription" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary">Saya adalah seorang web developer dan UI/UX designer dengan pengalaman lebih dari 5 tahun dalam industri teknologi. Saya memiliki passion yang besar dalam menciptakan solusi digital yang inovatif dan user-friendly.</textarea>
+                            </div>
+                            <button type="submit" class="bg-purple-primary text-white px-6 py-3 rounded-lg hover:bg-purple-dark transition-colors">
+                                <i class="fas fa-save mr-2"></i>Simpan Perubahan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Skills Tab -->
+                <div id="skillsTab" class="admin-tab-content hidden">
+                    <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-xl font-bold text-gray-800">Kelola Keahlian</h3>
+                            <button onclick="showAddSkillModal()" class="bg-purple-primary text-white px-4 py-2 rounded-lg hover:bg-purple-dark transition-colors">
+                                <i class="fas fa-plus mr-2"></i>Tambah Keahlian
+                            </button>
+                        </div>
+                        <div id="adminSkillsList" class="space-y-4">
+                            <!-- Skills list will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Tab -->
+                <div id="portfolioTab" class="admin-tab-content hidden">
+                    <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-xl font-bold text-gray-800">Kelola Portfolio</h3>
+                            <button onclick="showAddPortfolioModal()" class="bg-purple-primary text-white px-4 py-2 rounded-lg hover:bg-purple-dark transition-colors">
+                                <i class="fas fa-plus mr-2"></i>Tambah Portfolio
+                            </button>
+                        </div>
+                        <div id="adminPortfolioList" class="space-y-4">
+                            <!-- Portfolio list will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Messages Tab -->
+                <div id="messagesTab" class="admin-tab-content hidden">
+                    <div class="bg-white rounded-2xl shadow-lg p-8">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-xl font-bold text-gray-800">Pesan Masuk</h3>
+                            <div class="flex space-x-4">
+                                <button onclick="markAllAsRead()" class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600 transition-colors">
+                                    <i class="fas fa-check-double mr-2"></i>Tandai Semua Dibaca
+                                </button>
+                                <button onclick="deleteAllMessages()" class="bg-red-500 text-white px-4 py-2 rounded-lg hover:bg-red-600 transition-colors">
+                                    <i class="fas fa-trash mr-2"></i>Hapus Semua
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Message Statistics -->
+                        <div class="grid md:grid-cols-3 gap-6 mb-8">
+                            <div class="bg-gradient-to-r from-blue-500 to-blue-600 text-white p-6 rounded-xl">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <p class="text-blue-100">Total Pesan</p>
+                                        <p id="totalMessages" class="text-3xl font-bold">0</p>
+                                    </div>
+                                    <i class="fas fa-envelope text-4xl text-blue-200"></i>
+                                </div>
+                            </div>
+                            <div class="bg-gradient-to-r from-green-500 to-green-600 text-white p-6 rounded-xl">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <p class="text-green-100">Sudah Dibaca</p>
+                                        <p id="readMessages" class="text-3xl font-bold">0</p>
+                                    </div>
+                                    <i class="fas fa-check-circle text-4xl text-green-200"></i>
+                                </div>
+                            </div>
+                            <div class="bg-gradient-to-r from-red-500 to-red-600 text-white p-6 rounded-xl">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <p class="text-red-100">Belum Dibaca</p>
+                                        <p id="unreadMessages" class="text-3xl font-bold">0</p>
+                                    </div>
+                                    <i class="fas fa-exclamation-circle text-4xl text-red-200"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Message Filters -->
+                        <div class="flex flex-wrap gap-4 mb-6">
+                            <button onclick="filterMessages('all')" class="message-filter-btn active bg-purple-primary text-white px-4 py-2 rounded-lg hover:bg-purple-dark transition-colors">
+                                Semua Pesan
+                            </button>
+                            <button onclick="filterMessages('unread')" class="message-filter-btn bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition-colors">
+                                Belum Dibaca
+                            </button>
+                            <button onclick="filterMessages('read')" class="message-filter-btn bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition-colors">
+                                Sudah Dibaca
+                            </button>
+                        </div>
+
+                        <!-- Messages List -->
+                        <div id="messagesList" class="space-y-4">
+                            <!-- Messages will be populated by JavaScript -->
+                        </div>
+
+                        <!-- Empty State -->
+                        <div id="emptyMessages" class="text-center py-12 hidden">
+                            <i class="fas fa-inbox text-6xl text-gray-300 mb-4"></i>
+                            <h3 class="text-xl font-semibold text-gray-600 mb-2">Belum Ada Pesan</h3>
+                            <p class="text-gray-500">Pesan dari pengunjung akan muncul di sini</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Skill Modal -->
+    <div id="editSkillModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden z-50 flex items-center justify-center">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4">
+            <h3 class="text-xl font-bold text-gray-800 mb-6">Edit Keahlian</h3>
+            <form onsubmit="updateSkill(event)" class="space-y-4">
+                <input type="hidden" id="editSkillId">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Nama Keahlian</label>
+                    <input type="text" id="editSkillName" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Level (%)</label>
+                    <input type="number" id="editSkillLevel" min="0" max="100" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Icon/Logo</label>
+                    <div class="flex items-center space-x-4 mb-2">
+                        <div class="w-12 h-12 border-2 border-gray-300 rounded flex items-center justify-center">
+                            <img id="editSkillIconPreview" src="" alt="Skill Icon" class="w-10 h-10" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-10 h-10 bg-purple-primary rounded flex items-center justify-center text-white text-xs\'>?</div>';">
+                        </div>
+                        <div class="flex-1">
+                            <input type="file" id="editSkillIconUpload" accept="image/*" class="hidden" onchange="previewImage(this, 'editSkillIconPreview')">
+                            <button type="button" onclick="document.getElementById('editSkillIconUpload').click()" class="bg-purple-primary text-white px-3 py-2 rounded text-sm hover:bg-purple-dark transition-colors">
+                                <i class="fas fa-upload mr-1"></i>Upload
+                            </button>
+                        </div>
+                    </div>
+                    <input type="url" id="editSkillIconUrl" placeholder="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" onchange="updateImageFromUrl(this.value, 'editSkillIconPreview')">
+                </div>
+                <div class="flex space-x-4">
+                    <button type="submit" class="flex-1 bg-purple-primary text-white py-3 rounded-lg hover:bg-purple-dark transition-colors">
+                        Update
+                    </button>
+                    <button type="button" onclick="hideEditSkillModal()" class="flex-1 bg-gray-300 text-gray-700 py-3 rounded-lg hover:bg-gray-400 transition-colors">
+                        Batal
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Edit Portfolio Modal -->
+    <div id="editPortfolioModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden z-50 flex items-center justify-center">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4">
+            <h3 class="text-xl font-bold text-gray-800 mb-6">Edit Portfolio</h3>
+            <form onsubmit="updatePortfolio(event)" class="space-y-4">
+                <input type="hidden" id="editPortfolioId">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Judul Proyek</label>
+                    <input type="text" id="editPortfolioTitle" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Deskripsi</label>
+                    <textarea id="editPortfolioDescription" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" required></textarea>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Teknologi</label>
+                    <input type="text" id="editPortfolioTech" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" placeholder="React, Node.js, MongoDB" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Gambar Proyek</label>
+                    <div class="flex items-center space-x-4 mb-2">
+                        <div class="w-16 h-12 border-2 border-gray-300 rounded overflow-hidden">
+                            <img id="editPortfolioImagePreview" src="" alt="Portfolio Image" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-full bg-purple-primary flex items-center justify-center text-white text-xs\'>IMG</div>';">
+                        </div>
+                        <div class="flex-1">
+                            <input type="file" id="editPortfolioImageUpload" accept="image/*" class="hidden" onchange="previewImage(this, 'editPortfolioImagePreview')">
+                            <button type="button" onclick="document.getElementById('editPortfolioImageUpload').click()" class="bg-purple-primary text-white px-3 py-2 rounded text-sm hover:bg-purple-dark transition-colors">
+                                <i class="fas fa-upload mr-1"></i>Upload
+                            </button>
+                        </div>
+                    </div>
+                    <input type="url" id="editPortfolioImageUrl" placeholder="https://example.com/project-image.jpg" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" onchange="updateImageFromUrl(this.value, 'editPortfolioImagePreview')">
+                </div>
+                <div class="flex space-x-4">
+                    <button type="submit" class="flex-1 bg-purple-primary text-white py-3 rounded-lg hover:bg-purple-dark transition-colors">
+                        Update
+                    </button>
+                    <button type="button" onclick="hideEditPortfolioModal()" class="flex-1 bg-gray-300 text-gray-700 py-3 rounded-lg hover:bg-gray-400 transition-colors">
+                        Batal
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add Skill Modal -->
+    <div id="addSkillModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden z-50 flex items-center justify-center">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4">
+            <h3 class="text-xl font-bold text-gray-800 mb-6">Tambah Keahlian</h3>
+            <form onsubmit="addSkill(event)" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Nama Keahlian</label>
+                    <input type="text" id="skillName" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Level (%)</label>
+                    <input type="number" id="skillLevel" min="0" max="100" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Icon/Logo</label>
+                    <div class="flex items-center space-x-4 mb-2">
+                        <div class="w-12 h-12 border-2 border-gray-300 rounded flex items-center justify-center">
+                            <img id="skillIconPreview" src="" alt="Skill Icon" class="w-10 h-10" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-10 h-10 bg-purple-primary rounded flex items-center justify-center text-white text-xs\'>?</div>';">
+                        </div>
+                        <div class="flex-1">
+                            <input type="file" id="skillIconUpload" accept="image/*" class="hidden" onchange="previewImage(this, 'skillIconPreview')">
+                            <button type="button" onclick="document.getElementById('skillIconUpload').click()" class="bg-purple-primary text-white px-3 py-2 rounded text-sm hover:bg-purple-dark transition-colors">
+                                <i class="fas fa-upload mr-1"></i>Upload
+                            </button>
+                        </div>
+                    </div>
+                    <input type="url" id="skillIcon" placeholder="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/..." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" onchange="updateImageFromUrl(this.value, 'skillIconPreview')" required>
+                </div>
+                <div class="flex space-x-4">
+                    <button type="submit" class="flex-1 bg-purple-primary text-white py-3 rounded-lg hover:bg-purple-dark transition-colors">
+                        Tambah
+                    </button>
+                    <button type="button" onclick="hideAddSkillModal()" class="flex-1 bg-gray-300 text-gray-700 py-3 rounded-lg hover:bg-gray-400 transition-colors">
+                        Batal
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add Portfolio Modal -->
+    <div id="addPortfolioModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden z-50 flex items-center justify-center">
+        <div class="bg-white rounded-2xl p-8 max-w-md w-full mx-4">
+            <h3 class="text-xl font-bold text-gray-800 mb-6">Tambah Portfolio</h3>
+            <form onsubmit="addPortfolio(event)" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Judul Proyek</label>
+                    <input type="text" id="portfolioTitle" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Deskripsi</label>
+                    <textarea id="portfolioDescription" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" required></textarea>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Teknologi</label>
+                    <input type="text" id="portfolioTech" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" placeholder="React, Node.js, MongoDB" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Gambar Proyek</label>
+                    <div class="flex items-center space-x-4 mb-2">
+                        <div class="w-16 h-12 border-2 border-gray-300 rounded overflow-hidden">
+                            <img id="portfolioImagePreview" src="" alt="Portfolio Image" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-full h-full bg-purple-primary flex items-center justify-center text-white text-xs\'>IMG</div>';">
+                        </div>
+                        <div class="flex-1">
+                            <input type="file" id="portfolioImageUpload" accept="image/*" class="hidden" onchange="previewImage(this, 'portfolioImagePreview')">
+                            <button type="button" onclick="document.getElementById('portfolioImageUpload').click()" class="bg-purple-primary text-white px-3 py-2 rounded text-sm hover:bg-purple-dark transition-colors">
+                                <i class="fas fa-upload mr-1"></i>Upload
+                            </button>
+                        </div>
+                    </div>
+                    <input type="url" id="portfolioImageUrl" placeholder="https://example.com/project-image.jpg" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-primary" onchange="updateImageFromUrl(this.value, 'portfolioImagePreview')">
+                </div>
+                <div class="flex space-x-4">
+                    <button type="submit" class="flex-1 bg-purple-primary text-white py-3 rounded-lg hover:bg-purple-dark transition-colors">
+                        Tambah
+                    </button>
+                    <button type="button" onclick="hideAddPortfolioModal()" class="flex-1 bg-gray-300 text-gray-700 py-3 rounded-lg hover:bg-gray-400 transition-colors">
+                        Batal
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Portfolio Detail Modal -->
+    <div id="portfolioDetailModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden z-50 flex items-center justify-center">
+        <div class="bg-white rounded-2xl p-8 max-w-2xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+            <div class="flex justify-between items-start mb-6">
+                <h3 id="portfolioDetailTitle" class="text-2xl font-bold text-gray-800"></h3>
+                <button onclick="hidePortfolioDetail()" class="text-gray-500 hover:text-gray-700">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            
+            <div id="portfolioDetailImage" class="mb-6">
+                <!-- Image will be inserted here -->
+            </div>
+            
+            <div class="mb-6">
+                <h4 class="text-lg font-semibold text-gray-800 mb-2">Deskripsi Proyek</h4>
+                <p id="portfolioDetailDescription" class="text-gray-600 leading-relaxed"></p>
+            </div>
+            
+            <div class="mb-6">
+                <h4 class="text-lg font-semibold text-gray-800 mb-3">Teknologi yang Digunakan</h4>
+                <div id="portfolioDetailTech" class="flex flex-wrap gap-2">
+                    <!-- Tech badges will be inserted here -->
+                </div>
+            </div>
+            
+            <div class="mb-6">
+                <h4 class="text-lg font-semibold text-gray-800 mb-3">Fitur Utama</h4>
+                <ul class="list-disc list-inside text-gray-600 space-y-1">
+                    <li>Responsive design untuk semua perangkat</li>
+                    <li>User interface yang modern dan intuitif</li>
+                    <li>Performance yang optimal</li>
+                    <li>Keamanan tingkat tinggi</li>
+                    <li>SEO friendly</li>
+                </ul>
+            </div>
+            
+            <div class="flex space-x-4">
+                <button class="flex-1 bg-purple-primary text-white py-3 rounded-lg hover:bg-purple-dark transition-colors">
+                    <i class="fas fa-external-link-alt mr-2"></i>Demo Live
+                </button>
+                <button class="flex-1 border-2 border-purple-primary text-purple-primary py-3 rounded-lg hover:bg-purple-primary hover:text-white transition-colors">
+                    <i class="fab fa-github mr-2"></i>Source Code
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Data Storage
+        let isAdminLoggedIn = false;
+        let skills = [
+            { id: 1, name: 'JavaScript', level: 90, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
+            { id: 2, name: 'React', level: 85, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
+            { id: 3, name: 'Node.js', level: 80, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg' },
+            { id: 4, name: 'Python', level: 75, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg' },
+            { id: 5, name: 'UI/UX Design', level: 88, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg' },
+            { id: 6, name: 'Database', level: 82, icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg' }
+        ];
+
+        let portfolio = [
+            { id: 1, title: 'E-Commerce Platform', description: 'Platform e-commerce modern dengan fitur lengkap dan user experience yang optimal.', tech: 'React, Node.js, MongoDB', image: '' },
+            { id: 2, title: 'Mobile Banking App', description: 'Aplikasi mobile banking dengan keamanan tinggi dan interface yang user-friendly.', tech: 'React Native, Firebase', image: '' },
+            { id: 3, title: 'Corporate Website', description: 'Website corporate dengan design modern dan sistem manajemen konten yang mudah digunakan.', tech: 'Vue.js, Laravel, MySQL', image: '' }
+        ];
+
+        let messages = [
+            { id: 1, name: 'John Doe', email: 'john@example.com', message: 'Halo, saya tertarik dengan layanan web development Anda. Bisakah kita diskusi lebih lanjut?', date: new Date('2024-01-15T10:30:00'), read: false },
+            { id: 2, name: 'Sarah Wilson', email: 'sarah@company.com', message: 'Saya membutuhkan bantuan untuk redesign website perusahaan kami. Mohon info lebih lanjut mengenai portfolio dan harga.', date: new Date('2024-01-14T14:20:00'), read: true },
+            { id: 3, name: 'Michael Chen', email: 'michael@startup.com', message: 'Apakah Anda bisa membantu develop aplikasi mobile untuk startup kami? Kami butuh developer berpengalaman.', date: new Date('2024-01-13T09:15:00'), read: false }
+        ];
+
+        let currentMessageFilter = 'all';
+
+        // Image handling functions
+        function previewImage(input, previewId) {
+            const file = input.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const preview = document.getElementById(previewId);
+                    preview.src = e.target.result;
+                    preview.style.display = 'block';
+                    preview.parentElement.innerHTML = `<img id="${previewId}" src="${e.target.result}" alt="Preview" class="${preview.className}">`;
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function updateImageFromUrl(url, previewId) {
+            if (url) {
+                const preview = document.getElementById(previewId);
+                preview.src = url;
+                preview.style.display = 'block';
+                preview.parentElement.innerHTML = `<img id="${previewId}" src="${url}" alt="Preview" class="${preview.className}" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\\'w-full h-full bg-purple-primary flex items-center justify-center text-white text-xs\\'>Error</div>';">`;
+            }
+        }
+
+        // Navigation Functions
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Admin Authentication
+        function showAdminLogin() {
+            document.getElementById('adminLoginModal').classList.remove('hidden');
+        }
+
+        function hideAdminLogin() {
+            document.getElementById('adminLoginModal').classList.add('hidden');
+        }
+
+        function adminLogin(event) {
+            event.preventDefault();
+            const username = document.getElementById('adminUsername').value;
+            const password = document.getElementById('adminPassword').value;
+
+            if (username === 'admin' && password === 'password') {
+                isAdminLoggedIn = true;
+                hideAdminLogin();
+                showAdminPanel();
+                loadAdminData();
+            } else {
+                alert('Username atau password salah!');
+            }
+        }
+
+        function adminLogout() {
+            isAdminLoggedIn = false;
+            hideAdminPanel();
+        }
+
+        function showAdminPanel() {
+            document.getElementById('adminPanel').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function hideAdminPanel() {
+            document.getElementById('adminPanel').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Admin Panel Functions
+        function showAdminTab(tabName) {
+            // Hide all tabs
+            document.querySelectorAll('.admin-tab-content').forEach(tab => {
+                tab.classList.add('hidden');
+            });
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+                btn.classList.remove('active', 'border-purple-primary', 'text-purple-primary');
+                btn.classList.add('border-transparent', 'text-gray-500');
+            });
+            
+            // Show selected tab
+            document.getElementById(tabName + 'Tab').classList.remove('hidden');
+            
+            // Add active class to selected button
+            event.target.classList.add('active', 'border-purple-primary', 'text-purple-primary');
+            event.target.classList.remove('border-transparent', 'text-gray-500');
+        }
+
+        function loadAdminData() {
+            loadAdminSkills();
+            loadAdminPortfolio();
+            loadAdminMessages();
+            updateMessageCount();
+        }
+
+        // Profile Management
+        function updateProfile(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('editName').value;
+            const title = document.getElementById('editTitle').value;
+            const email = document.getElementById('editEmail').value;
+            const phone = document.getElementById('editPhone').value;
+            const location = document.getElementById('editLocation').value;
+            const experience = document.getElementById('editExperience').value;
+            const heroDescription = document.getElementById('editHeroDescription').value;
+            const aboutDescription = document.getElementById('editAboutDescription').value;
+
+            // Get image URLs
+            const heroImageSrc = document.getElementById('heroImagePreview').src;
+            const aboutImageSrc = document.getElementById('aboutImagePreview').src;
+
+            // Update frontend
+            document.getElementById('heroName').textContent = name;
+            document.getElementById('heroTitle').textContent = title;
+            document.getElementById('heroDescription').textContent = heroDescription;
+            document.getElementById('aboutDescription').textContent = aboutDescription;
+            document.getElementById('aboutEmail').textContent = email;
+            document.getElementById('aboutPhone').textContent = phone;
+            document.getElementById('aboutLocation').textContent = location;
+            document.getElementById('aboutExperience').textContent = experience;
+            document.getElementById('contactEmail').textContent = email;
+            document.getElementById('contactPhone').textContent = phone;
+            document.getElementById('contactLocation').textContent = location;
+
+            // Update profile images
+            if (heroImageSrc && heroImageSrc !== '') {
+                const heroImg = document.querySelector('#home img');
+                if (heroImg) heroImg.src = heroImageSrc;
+            }
+            if (aboutImageSrc && aboutImageSrc !== '') {
+                const aboutImg = document.querySelector('#about img');
+                if (aboutImg) aboutImg.src = aboutImageSrc;
+            }
+
+            alert('Profil berhasil diperbarui!');
+        }
+
+        // Skills Management
+        function loadAdminSkills() {
+            const container = document.getElementById('adminSkillsList');
+            container.innerHTML = '';
+
+            skills.forEach(skill => {
+                const skillElement = document.createElement('div');
+                skillElement.className = 'flex items-center justify-between p-4 bg-gray-50 rounded-lg';
+                skillElement.innerHTML = `
+                    <div class="flex items-center">
+                        <img src="${skill.icon}" alt="${skill.name}" class="w-8 h-8 mr-4" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-8 h-8 bg-purple-primary rounded mr-4 flex items-center justify-center text-white text-xs\'>${skill.name.charAt(0)}</div><div><h4 class=\'font-semibold\'>${skill.name}</h4><p class=\'text-sm text-gray-600\'>${skill.level}%</p></div>';">
+                        <div>
+                            <h4 class="font-semibold">${skill.name}</h4>
+                            <p class="text-sm text-gray-600">${skill.level}%</p>
+                        </div>
+                    </div>
+                    <div class="flex space-x-2">
+                        <button onclick="editSkill(${skill.id})" class="text-blue-500 hover:text-blue-700">
+                            <i class="fas fa-edit"></i>
+                        </button>
+                        <button onclick="deleteSkill(${skill.id})" class="text-red-500 hover:text-red-700">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                `;
+                container.appendChild(skillElement);
+            });
+
+            // Update frontend skills
+            renderSkills();
+        }
+
+        function renderSkills() {
+            const container = document.getElementById('skillsContainer');
+            container.innerHTML = '';
+
+            skills.forEach(skill => {
+                const skillElement = document.createElement('div');
+                skillElement.className = 'bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow';
+                skillElement.innerHTML = `
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+                            <img src="${skill.icon}" alt="${skill.name}" class="w-12 h-12" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'w-12 h-12 bg-gradient-to-br from-purple-primary to-purple-dark rounded-full flex items-center justify-center text-white text-xl\'>${skill.name.charAt(0)}</div>';">
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">${skill.name}</h3>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-gradient-to-r from-purple-primary to-purple-dark h-2 rounded-full transition-all duration-1000" style="width: ${skill.level}%"></div>
+                        </div>
+                        <span class="text-purple-primary font-semibold">${skill.level}%</span>
+                    </div>
+                `;
+                container.appendChild(skillElement);
+            });
+        }
+
+        function showAddSkillModal() {
+            document.getElementById('addSkillModal').classList.remove('hidden');
+        }
+
+        function hideAddSkillModal() {
+            document.getElementById('addSkillModal').classList.add('hidden');
+            document.getElementById('skillName').value = '';
+            document.getElementById('skillLevel').value = '';
+            document.getElementById('skillIcon').value = '';
+            document.getElementById('skillIconPreview').src = '';
+        }
+
+        function addSkill(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('skillName').value;
+            const level = parseInt(document.getElementById('skillLevel').value);
+            const icon = document.getElementById('skillIcon').value || document.getElementById('skillIconPreview').src;
+
+            const newSkill = {
+                id: Date.now(),
+                name: name,
+                level: level,
+                icon: icon
+            };
+
+            skills.push(newSkill);
+            loadAdminSkills();
+            hideAddSkillModal();
+            alert('Keahlian berhasil ditambahkan!');
+        }
+
+        function editSkill(id) {
+            const skill = skills.find(s => s.id === id);
+            if (skill) {
+                document.getElementById('editSkillId').value = skill.id;
+                document.getElementById('editSkillName').value = skill.name;
+                document.getElementById('editSkillLevel').value = skill.level;
+                document.getElementById('editSkillIconUrl').value = skill.icon;
+                document.getElementById('editSkillIconPreview').src = skill.icon;
+                document.getElementById('editSkillModal').classList.remove('hidden');
+            }
+        }
+
+        function hideEditSkillModal() {
+            document.getElementById('editSkillModal').classList.add('hidden');
+        }
+
+        function updateSkill(event) {
+            event.preventDefault();
+            
+            const id = parseInt(document.getElementById('editSkillId').value);
+            const name = document.getElementById('editSkillName').value;
+            const level = parseInt(document.getElementById('editSkillLevel').value);
+            const icon = document.getElementById('editSkillIconUrl').value || document.getElementById('editSkillIconPreview').src;
+
+            const skillIndex = skills.findIndex(s => s.id === id);
+            if (skillIndex !== -1) {
+                skills[skillIndex] = { id, name, level, icon };
+                loadAdminSkills();
+                hideEditSkillModal();
+                alert('Keahlian berhasil diperbarui!');
+            }
+        }
+
+        function deleteSkill(id) {
+            if (confirm('Apakah Anda yakin ingin menghapus keahlian ini?')) {
+                skills = skills.filter(skill => skill.id !== id);
+                loadAdminSkills();
+                alert('Keahlian berhasil dihapus!');
+            }
+        }
+
+        // Portfolio Management
+        function loadAdminPortfolio() {
+            const container = document.getElementById('adminPortfolioList');
+            if (!container) return;
+            
+            container.innerHTML = '';
+
+            if (portfolio.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-8 text-gray-500">
+                        <i class="fas fa-briefcase text-4xl mb-4"></i>
+                        <p>Belum ada portfolio. Klik "Tambah Portfolio" untuk menambahkan.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            portfolio.forEach(item => {
+                const portfolioElement = document.createElement('div');
+                portfolioElement.className = 'p-4 bg-gray-50 rounded-lg border border-gray-200 hover:border-purple-300 transition-colors';
+                portfolioElement.innerHTML = `
+                    <div class="flex justify-between items-start">
+                        <div class="flex items-start space-x-4 flex-1">
+                            <div class="w-16 h-12 rounded border overflow-hidden flex-shrink-0">
+                                ${item.image && item.image.trim() !== '' ? 
+                                    `<img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\\'w-full h-full bg-purple-primary flex items-center justify-center text-white text-xs\\'>IMG</div>';">` : 
+                                    '<div class="w-full h-full bg-purple-primary flex items-center justify-center text-white text-xs">IMG</div>'
+                                }
+                            </div>
+                            <div class="flex-1 min-w-0">
+                                <h4 class="font-semibold text-lg mb-2 text-gray-800 truncate">${item.title}</h4>
+                                <p class="text-gray-600 mb-2 text-sm line-clamp-2">${item.description}</p>
+                                <div class="flex flex-wrap gap-1 mb-2">
+                                    ${item.tech.split(', ').map(tech => `<span class="bg-purple-100 text-purple-700 px-2 py-1 rounded text-xs">${tech.trim()}</span>`).join('')}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex space-x-2 ml-4 flex-shrink-0">
+                            <button onclick="editPortfolioItem(${item.id})" class="p-2 text-blue-500 hover:text-blue-700 hover:bg-blue-50 rounded transition-colors" title="Edit Portfolio">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button onclick="deletePortfolioItem(${item.id})" class="p-2 text-red-500 hover:text-red-700 hover:bg-red-50 rounded transition-colors" title="Hapus Portfolio">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(portfolioElement);
+            });
+
+            // Update frontend portfolio
+            renderPortfolio();
+        }
+
+        function renderPortfolio() {
+            const container = document.getElementById('portfolioContainer');
+            if (!container) return;
+            
+            container.innerHTML = '';
+
+            if (portfolio.length === 0) {
+                container.innerHTML = `
+                    <div class="col-span-full text-center py-12">
+                        <i class="fas fa-briefcase text-6xl text-gray-300 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-gray-600 mb-2">Belum Ada Portfolio</h3>
+                        <p class="text-gray-500">Portfolio akan ditampilkan di sini setelah ditambahkan melalui admin panel</p>
+                    </div>
+                `;
+                return;
+            }
+
+            portfolio.forEach(item => {
+                const portfolioElement = document.createElement('div');
+                portfolioElement.className = 'bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow';
+                portfolioElement.innerHTML = `
+                    <div class="h-48 ${item.image && item.image.trim() !== '' ? 'overflow-hidden' : 'bg-gradient-to-br from-purple-primary to-purple-dark flex items-center justify-center text-white text-4xl'}">
+                        ${item.image && item.image.trim() !== '' ? 
+                            `<img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\\'h-48 bg-gradient-to-br from-purple-primary to-purple-dark flex items-center justify-center text-white text-4xl\\><i class=\\'fas fa-laptop-code\\></i></div>';">` : 
+                            '<i class="fas fa-laptop-code"></i>'
+                        }
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">${item.title}</h3>
+                        <p class="text-gray-600 mb-4 line-clamp-3">${item.description}</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            ${item.tech.split(', ').map(tech => `<span class="bg-purple-100 text-purple-primary px-3 py-1 rounded-full text-sm">${tech.trim()}</span>`).join('')}
+                        </div>
+                        <button onclick="showPortfolioDetail(${item.id})" class="w-full bg-purple-primary text-white py-2 rounded-lg hover:bg-purple-dark transition-colors">
+                            <i class="fas fa-external-link-alt mr-2"></i>Lihat Detail
+                        </button>
+                    </div>
+                `;
+                container.appendChild(portfolioElement);
+            });
+        }
+
+        function showAddPortfolioModal() {
+            document.getElementById('addPortfolioModal').classList.remove('hidden');
+        }
+
+        function hideAddPortfolioModal() {
+            document.getElementById('addPortfolioModal').classList.add('hidden');
+            
+            // Reset form fields
+            document.getElementById('portfolioTitle').value = '';
+            document.getElementById('portfolioDescription').value = '';
+            document.getElementById('portfolioTech').value = '';
+            document.getElementById('portfolioImageUrl').value = '';
+            
+            // Reset image preview
+            const previewContainer = document.getElementById('portfolioImagePreview').parentElement;
+            previewContainer.innerHTML = '<div id="portfolioImagePreview" class="w-full h-full bg-purple-primary flex items-center justify-center text-white text-xs">IMG</div>';
+        }
+
+        function addPortfolio(event) {
+            event.preventDefault();
+            
+            const title = document.getElementById('portfolioTitle').value.trim();
+            const description = document.getElementById('portfolioDescription').value.trim();
+            const tech = document.getElementById('portfolioTech').value.trim();
+            
+            // Get image from URL input or preview
+            let image = document.getElementById('portfolioImageUrl').value.trim();
+            if (!image) {
+                const previewImg = document.getElementById('portfolioImagePreview');
+                if (previewImg && previewImg.src && previewImg.src !== window.location.href && !previewImg.src.includes('data:')) {
+                    image = previewImg.src;
+                }
+            }
+
+            // Validation
+            if (!title || !description || !tech) {
+                alert('Mohon lengkapi semua field yang wajib diisi!');
+                return;
+            }
+
+            const newPortfolio = {
+                id: Date.now(),
+                title: title,
+                description: description,
+                tech: tech,
+                image: image || ''
+            };
+
+            portfolio.push(newPortfolio);
+            console.log('Portfolio added:', newPortfolio);
+            console.log('Current portfolio array:', portfolio);
+            
+            loadAdminPortfolio();
+            hideAddPortfolioModal();
+            alert('Portfolio berhasil ditambahkan!');
+        }
+
+        // Fungsi edit untuk portfolio yang sudah ada
+        function editPortfolioItem(id) {
+            console.log('Editing portfolio with ID:', id);
+            
+            // Validasi dan konversi ID
+            let portfolioId;
+            if (typeof id === 'string') {
+                portfolioId = parseInt(id);
+            } else if (typeof id === 'number') {
+                portfolioId = id;
+            } else {
+                portfolioId = Number(id);
+            }
+            
+            console.log('Converted ID:', portfolioId);
+            
+            // Validasi ID
+            if (isNaN(portfolioId) || portfolioId <= 0) {
+                console.error('Invalid portfolio ID:', id);
+                alert('ID portfolio tidak valid!');
+                return;
+            }
+            
+            // Cari item portfolio
+            const item = portfolio.find(p => p.id === portfolioId);
+            console.log('Found portfolio item:', item);
+            console.log('All portfolio items:', portfolio);
+            
+            if (!item) {
+                console.error('Portfolio not found! Available IDs:', portfolio.map(p => p.id));
+                alert('Portfolio tidak ditemukan!');
+                return;
+            }
+
+            try {
+                // Cek keberadaan semua element DOM
+                const editPortfolioId = document.getElementById('editPortfolioId');
+                const editPortfolioTitle = document.getElementById('editPortfolioTitle');
+                const editPortfolioDescription = document.getElementById('editPortfolioDescription');
+                const editPortfolioTech = document.getElementById('editPortfolioTech');
+                const editPortfolioImageUrl = document.getElementById('editPortfolioImageUrl');
+                const editPortfolioImagePreview = document.getElementById('editPortfolioImagePreview');
+                const editPortfolioModal = document.getElementById('editPortfolioModal');
+
+                // Validasi element
+                if (!editPortfolioId || !editPortfolioTitle || !editPortfolioDescription || 
+                    !editPortfolioTech || !editPortfolioImageUrl || !editPortfolioModal) {
+                    console.error('Some form elements not found');
+                    alert('Error: Form element tidak ditemukan!');
+                    return;
+                }
+
+                // Isi form dengan data portfolio
+                editPortfolioId.value = item.id;
+                editPortfolioTitle.value = item.title || '';
+                editPortfolioDescription.value = item.description || '';
+                editPortfolioTech.value = item.tech || '';
+                editPortfolioImageUrl.value = item.image || '';
+                
+                // Update preview image
+                if (editPortfolioImagePreview) {
+                    const previewContainer = editPortfolioImagePreview.parentElement;
+                    
+                    if (item.image && item.image.trim() !== '') {
+                        previewContainer.innerHTML = `<img id="editPortfolioImagePreview" src="${item.image}" alt="Portfolio Image" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\\'w-full h-full bg-purple-primary flex items-center justify-center text-white text-xs\\'>IMG</div>';">`;
+                    } else {
+                        previewContainer.innerHTML = '<div id="editPortfolioImagePreview" class="w-full h-full bg-purple-primary flex items-center justify-center text-white text-xs">IMG</div>';
+                    }
+                }
+                
+                // Tampilkan modal
+                editPortfolioModal.classList.remove('hidden');
+                console.log('Edit modal opened successfully');
+                
+            } catch (error) {
+                console.error('Error opening edit modal:', error);
+                alert('Terjadi kesalahan saat membuka form edit: ' + error.message);
+            }
+        }
+
+        function hideEditPortfolioModal() {
+            document.getElementById('editPortfolioModal').classList.add('hidden');
+        }
+
+        function updatePortfolio(event) {
+            event.preventDefault();
+            
+            const id = parseInt(document.getElementById('editPortfolioId').value);
+            const title = document.getElementById('editPortfolioTitle').value.trim();
+            const description = document.getElementById('editPortfolioDescription').value.trim();
+            const tech = document.getElementById('editPortfolioTech').value.trim();
+            
+            // Validation
+            if (!title || !description || !tech) {
+                alert('Mohon lengkapi semua field yang wajib diisi!');
+                return;
+            }
+            
+            // Get image from URL input or preview
+            let image = document.getElementById('editPortfolioImageUrl').value.trim();
+            if (!image) {
+                const previewImg = document.getElementById('editPortfolioImagePreview');
+                if (previewImg && previewImg.src && previewImg.src !== window.location.href && !previewImg.src.includes('data:')) {
+                    image = previewImg.src;
+                }
+            }
+
+            console.log('Updating portfolio with ID:', id);
+            const portfolioIndex = portfolio.findIndex(p => p.id === id);
+            console.log('Portfolio index found:', portfolioIndex);
+            
+            if (portfolioIndex !== -1) {
+                portfolio[portfolioIndex] = { 
+                    id: id, 
+                    title: title, 
+                    description: description, 
+                    tech: tech, 
+                    image: image || '' 
+                };
+                console.log('Portfolio updated:', portfolio[portfolioIndex]);
+                console.log('Current portfolio array:', portfolio);
+                
+                loadAdminPortfolio();
+                hideEditPortfolioModal();
+                alert('Portfolio berhasil diperbarui!');
+            } else {
+                alert('Portfolio tidak ditemukan untuk diperbarui!');
+            }
+        }
+
+        // Fungsi delete untuk portfolio yang sudah ada
+        function deletePortfolioItem(id) {
+            console.log('Attempting to delete portfolio with ID:', id);
+            console.log('Current portfolio array before delete:', portfolio);
+            
+            // Validasi dan konversi ID
+            let portfolioId;
+            if (typeof id === 'string') {
+                portfolioId = parseInt(id);
+            } else if (typeof id === 'number') {
+                portfolioId = id;
+            } else {
+                portfolioId = Number(id);
+            }
+            
+            console.log('Converted ID:', portfolioId);
+            
+            // Validasi ID
+            if (isNaN(portfolioId) || portfolioId <= 0) {
+                console.error('Invalid portfolio ID:', id);
+                alert('ID portfolio tidak valid!');
+                return;
+            }
+            
+            // Cari item yang akan dihapus untuk konfirmasi
+            const itemToDelete = portfolio.find(item => item.id === portfolioId);
+            if (!itemToDelete) {
+                console.error('Portfolio not found for deletion. ID:', portfolioId);
+                console.error('Available portfolio IDs:', portfolio.map(p => p.id));
+                alert('Portfolio tidak ditemukan!');
+                return;
+            }
+            
+            // Konfirmasi dengan nama portfolio
+            const confirmMessage = `Apakah Anda yakin ingin menghapus portfolio "${itemToDelete.title}"?\n\nTindakan ini tidak dapat dibatalkan.`;
+            
+            if (confirm(confirmMessage)) {
+                try {
+                    const portfolioIndex = portfolio.findIndex(item => item.id === portfolioId);
+                    console.log('Portfolio index found for deletion:', portfolioIndex);
+                    
+                    if (portfolioIndex !== -1) {
+                        const deletedItem = portfolio.splice(portfolioIndex, 1);
+                        console.log('Portfolio deleted:', deletedItem[0]);
+                        console.log('Portfolio array after deletion:', portfolio);
+                        
+                        // Reload admin portfolio list dan frontend
+                        loadAdminPortfolio();
+                        alert(`Portfolio "${deletedItem[0].title}" berhasil dihapus!`);
+                    } else {
+                        console.error('Portfolio index not found. This should not happen.');
+                        alert('Terjadi kesalahan: Portfolio tidak ditemukan dalam array!');
+                    }
+                } catch (error) {
+                    console.error('Error deleting portfolio:', error);
+                    alert('Terjadi kesalahan saat menghapus portfolio: ' + error.message);
+                }
+            }
+        }
+
+        // Portfolio Detail Functions
+        function showPortfolioDetail(id) {
+            const item = portfolio.find(p => p.id === id);
+            if (item) {
+                document.getElementById('portfolioDetailTitle').textContent = item.title;
+                document.getElementById('portfolioDetailDescription').textContent = item.description;
+                
+                // Update image
+                const imageContainer = document.getElementById('portfolioDetailImage');
+                if (item.image) {
+                    imageContainer.innerHTML = `<img src="${item.image}" alt="${item.title}" class="w-full h-64 object-cover rounded-lg shadow-lg" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\\'w-full h-64 bg-gradient-to-br from-purple-primary to-purple-dark rounded-lg flex items-center justify-center text-white text-6xl\\><i class=\\'fas fa-laptop-code\\></i></div>';">`;
+                } else {
+                    imageContainer.innerHTML = '<div class="w-full h-64 bg-gradient-to-br from-purple-primary to-purple-dark rounded-lg flex items-center justify-center text-white text-6xl"><i class="fas fa-laptop-code"></i></div>';
+                }
+                
+                // Update tech badges
+                const techContainer = document.getElementById('portfolioDetailTech');
+                techContainer.innerHTML = item.tech.split(', ').map(tech => 
+                    `<span class="bg-purple-100 text-purple-primary px-4 py-2 rounded-full text-sm font-medium">${tech}</span>`
+                ).join('');
+                
+                document.getElementById('portfolioDetailModal').classList.remove('hidden');
+            }
+        }
+
+        function hidePortfolioDetail() {
+            document.getElementById('portfolioDetailModal').classList.add('hidden');
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Contact Form Functions
+        function submitContactForm(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('contactName').value;
+            const email = document.getElementById('contactEmailInput').value;
+            const message = document.getElementById('contactMessage').value;
+
+            const newMessage = {
+                id: Date.now(),
+                name: name,
+                email: email,
+                message: message,
+                date: new Date(),
+                read: false
+            };
+
+            messages.unshift(newMessage);
+            updateMessageCount();
+            
+            // Reset form
+            document.getElementById('contactName').value = '';
+            document.getElementById('contactEmailInput').value = '';
+            document.getElementById('contactMessage').value = '';
+            
+            // Show success message
+            alert('Terima kasih! Pesan Anda telah berhasil dikirim. Saya akan segera merespons.');
+            
+            // Update admin panel if open
+            if (isAdminLoggedIn) {
+                loadAdminMessages();
+            }
+        }
+
+        // Message Management Functions
+        function updateMessageCount() {
+            const unreadCount = messages.filter(msg => !msg.read).length;
+            const countElement = document.getElementById('messageCount');
+            if (countElement) {
+                countElement.textContent = unreadCount;
+                countElement.style.display = unreadCount > 0 ? 'inline' : 'none';
+            }
+        }
+
+        function loadAdminMessages() {
+            updateMessageStatistics();
+            renderMessages();
+        }
+
+        function updateMessageStatistics() {
+            const total = messages.length;
+            const read = messages.filter(msg => msg.read).length;
+            const unread = total - read;
+
+            document.getElementById('totalMessages').textContent = total;
+            document.getElementById('readMessages').textContent = read;
+            document.getElementById('unreadMessages').textContent = unread;
+        }
+
+        function renderMessages() {
+            const container = document.getElementById('messagesList');
+            const emptyState = document.getElementById('emptyMessages');
+            
+            let filteredMessages = messages;
+            
+            if (currentMessageFilter === 'read') {
+                filteredMessages = messages.filter(msg => msg.read);
+            } else if (currentMessageFilter === 'unread') {
+                filteredMessages = messages.filter(msg => !msg.read);
+            }
+
+            if (filteredMessages.length === 0) {
+                container.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+            container.innerHTML = '';
+
+            filteredMessages.forEach(message => {
+                const messageElement = document.createElement('div');
+                messageElement.className = `p-6 border rounded-xl transition-all hover:shadow-md ${message.read ? 'bg-gray-50 border-gray-200' : 'bg-blue-50 border-blue-200'}`;
+                
+                const timeAgo = getTimeAgo(message.date);
+                
+                messageElement.innerHTML = `
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 bg-gradient-to-br from-purple-primary to-purple-dark rounded-full flex items-center justify-center text-white font-bold">
+                                ${message.name.charAt(0).toUpperCase()}
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">${message.name}</h4>
+                                <p class="text-sm text-gray-600">${message.email}</p>
+                            </div>
+                            ${!message.read ? '<span class="bg-red-500 text-white text-xs px-2 py-1 rounded-full">Baru</span>' : ''}
+                        </div>
+                        <div class="flex items-center space-x-2 text-sm text-gray-500">
+                            <i class="fas fa-clock"></i>
+                            <span>${timeAgo}</span>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <p class="text-gray-700 leading-relaxed">${message.message}</p>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <div class="flex space-x-2">
+                            ${!message.read ? `<button onclick="markAsRead(${message.id})" class="bg-green-500 text-white px-3 py-1 rounded text-sm hover:bg-green-600 transition-colors">
+                                <i class="fas fa-check mr-1"></i>Tandai Dibaca
+                            </button>` : ''}
+                            <button onclick="replyToMessage('${message.email}', '${message.name}')" class="bg-purple-primary text-white px-3 py-1 rounded text-sm hover:bg-purple-dark transition-colors">
+                                <i class="fas fa-reply mr-1"></i>Balas
+                            </button>
+                        </div>
+                        <button onclick="deleteMessage(${message.id})" class="text-red-500 hover:text-red-700 text-sm">
+                            <i class="fas fa-trash mr-1"></i>Hapus
+                        </button>
+                    </div>
+                `;
+                container.appendChild(messageElement);
+            });
+        }
+
+        function getTimeAgo(date) {
+            const now = new Date();
+            const diffInSeconds = Math.floor((now - date) / 1000);
+            
+            if (diffInSeconds < 60) return 'Baru saja';
+            if (diffInSeconds < 3600) return `${Math.floor(diffInSeconds / 60)} menit lalu`;
+            if (diffInSeconds < 86400) return `${Math.floor(diffInSeconds / 3600)} jam lalu`;
+            if (diffInSeconds < 2592000) return `${Math.floor(diffInSeconds / 86400)} hari lalu`;
+            
+            return date.toLocaleDateString('id-ID');
+        }
+
+        function filterMessages(filter) {
+            currentMessageFilter = filter;
+            
+            // Update filter buttons
+            document.querySelectorAll('.message-filter-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-purple-primary', 'text-white');
+                btn.classList.add('bg-gray-200', 'text-gray-700');
+            });
+            
+            event.target.classList.add('active', 'bg-purple-primary', 'text-white');
+            event.target.classList.remove('bg-gray-200', 'text-gray-700');
+            
+            renderMessages();
+        }
+
+        function markAsRead(id) {
+            const message = messages.find(msg => msg.id === id);
+            if (message) {
+                message.read = true;
+                updateMessageCount();
+                loadAdminMessages();
+            }
+        }
+
+        function markAllAsRead() {
+            if (confirm('Tandai semua pesan sebagai sudah dibaca?')) {
+                messages.forEach(msg => msg.read = true);
+                updateMessageCount();
+                loadAdminMessages();
+            }
+        }
+
+        function deleteMessage(id) {
+            if (confirm('Hapus pesan ini?')) {
+                const index = messages.findIndex(msg => msg.id === id);
+                if (index !== -1) {
+                    messages.splice(index, 1);
+                    updateMessageCount();
+                    loadAdminMessages();
+                }
+            }
+        }
+
+        function deleteAllMessages() {
+            if (confirm('Hapus semua pesan? Tindakan ini tidak dapat dibatalkan.')) {
+                messages.length = 0;
+                updateMessageCount();
+                loadAdminMessages();
+            }
+        }
+
+        function replyToMessage(email, name) {
+            const subject = `Re: Pesan dari ${name}`;
+            const body = `Halo ${name},\n\nTerima kasih atas pesan Anda. \n\nSalam,\nEko Onny`;
+            
+            // Create mailto link
+            const mailtoLink = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            
+            // Try to open email client
+            window.location.href = mailtoLink;
+        }
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            renderSkills();
+            renderPortfolio();
+            updateMessageCount();
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'980cbdc8f4b59610',t:'MTc1ODE1NTQ5Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
